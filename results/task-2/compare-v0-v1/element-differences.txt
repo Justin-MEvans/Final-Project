@@ -1,0 +1,3 @@
+audit logging - docker configuration
+audit logging - docker daemon
+audit logging - docker socket

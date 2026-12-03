@@ -1,0 +1,27 @@
+test_archive_metadata_excluded_and_sample_limited (test_project.ProjectTests.test_archive_metadata_excluded_and_sample_limited) ... ok
+test_chain_of_thought_prompt (test_project.ProjectTests.test_chain_of_thought_prompt) ... ok
+test_collect_llm_outputs (test_project.ProjectTests.test_collect_llm_outputs) ... ok
+test_compare_names_detects_both_added_and_removed (test_project.ProjectTests.test_compare_names_detects_both_added_and_removed) ... ok
+test_compare_requirements_preserves_commas (test_project.ProjectTests.test_compare_requirements_preserves_commas) ... ok
+test_empty_requirements_rejected (test_project.ProjectTests.test_empty_requirements_rejected) ... ok
+test_execute_hadolint_aggregates_and_filters (test_project.ProjectTests.test_execute_hadolint_aggregates_and_filters) ... ok
+test_extract_uses_three_prompts_and_reuses_identical_input (test_project.ProjectTests.test_extract_uses_three_prompts_and_reuses_identical_input) ... same.pdf: chunk 1
+ok
+test_few_shot_prompt (test_project.ProjectTests.test_few_shot_prompt) ... ok
+test_host_root_requirement_does_not_map_to_image_user (test_project.ProjectTests.test_host_root_requirement_does_not_map_to_image_user) ... ok
+test_load_difference_files (test_project.ProjectTests.test_load_difference_files) ... ok
+test_load_yaml_files (test_project.ProjectTests.test_load_yaml_files) ... ok
+test_map_rules_all_three_outcomes (test_project.ProjectTests.test_map_rules_all_three_outcomes) ... ok
+test_no_mapping_runs_all_and_empty_csv_has_headers (test_project.ProjectTests.test_no_mapping_runs_all_and_empty_csv_has_headers) ... ok
+test_real_hadolint (test_project.ProjectTests.test_real_hadolint) ... ok
+test_scan_process_failure_is_not_a_clean_result (test_project.ProjectTests.test_scan_process_failure_is_not_a_clean_result) ... ok
+test_validate_documents_rejects_non_pdf (test_project.ProjectTests.test_validate_documents_rejects_non_pdf) ... ok
+test_write_csv (test_project.ProjectTests.test_write_csv) ... ok
+test_yaml_cli_pipeline (test_project.ProjectTests.test_yaml_cli_pipeline) ... ok
+test_zero_shot_prompt (test_project.ProjectTests.test_zero_shot_prompt) ... ok
+test_zip_traversal_rejected (test_project.ProjectTests.test_zip_traversal_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.230s
+
+OK

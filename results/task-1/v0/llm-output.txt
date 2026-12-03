@@ -1,0 +1,1392 @@
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure a separate partition for containers has been created
+2: Ensure only trusted users are allowed to control Docker daemon
+3: Ensure auditing is configured for the Docker daemon
+4: Ensure auditing is configured for Docker files and directories - /run/containerd
+5: Ensure auditing is configured for Docker files and directories - /var/lib/docker
+6: Ensure auditing is configured for Docker files and directories - /etc/docker
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Container Partitioning Security, 2: Daemon Access Control, 3: Daemon Auditing, 4: Daemon Auditing, 5: File/Directory Auditing, 6: File/Directory Auditing
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure a separate partition for containers has been created
+2: Ensure only trusted users are allowed to control Docker daemon
+3: Ensure auditing is configured for the Docker daemon
+4: Ensure auditing is configured for Docker files and directories - /run/containerd
+5: Ensure auditing is configured for Docker files and directories - /var/lib/docker
+6: Ensure auditing is configured for Docker files and directories - /etc/docker
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Docker daemon security
+3: Audit logging
+4: Docker file auditing
+5: Docker directory auditing
+6: Docker configuration auditing
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure a separate partition for containers has been created
+2: Ensure only trusted users are allowed to control Docker daemon
+3: Ensure auditing is configured for the Docker daemon
+4: Ensure auditing is configured for Docker files and directories - /run/containerd
+5: Ensure auditing is configured for Docker files and directories - /var/lib/docker
+6: Ensure auditing is configured for Docker files and directories - /etc/docker
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Container Partitioning, Docker
+2: Docker Daemon Security, User Control
+3: Docker Daemon Auditing, Security
+4: Docker Daemon Auditing, Security
+5: Docker File/Directory Auditing, Security
+6: Docker File/Directory Auditing, Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure auditing is configured for Docker files and directories - docker.service
+2: Ensure auditing is configured for Docker files and directories - containerd.sock
+3: Ensure auditing is configured for Docker files and directories - docker.socket
+4: Ensure auditing is configured for Docker files and directories - /etc/default/docker
+5: Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+6: Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Audit Logging - Docker
+2: Audit Logging - containerd
+3: Audit Logging - Docker Socket
+4: Audit Logging - Docker Configuration
+5: Audit Logging - Docker Daemon
+6: Audit Logging - Containerd
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure auditing is configured for Docker files and directories - docker.service
+2: Ensure auditing is configured for Docker files and directories - containerd.sock
+3: Ensure auditing is configured for Docker files and directories - docker.socket
+4: Ensure auditing is configured for Docker files and directories - /etc/default/docker
+5: Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+6: Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user, Security
+2: Docker daemon auditing, Security
+3: Docker socket auditing, Security
+4: Docker configuration, Security
+5: Docker JSON configuration, Security
+6: Container configuration, Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure auditing is configured for Docker files and directories - docker.service
+2: Ensure auditing is configured for Docker files and directories - containerd.sock
+3: Ensure auditing is configured for Docker files and directories - docker.socket
+4: Ensure auditing is configured for Docker files and directories - /etc/default/docker
+5: Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+6: Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Audit Logging, Docker
+2: Audit Logging, containerd
+3: Audit Logging, docker
+4: Audit Logging, /etc/default/docker
+5: Audit Logging, /etc/docker/daemon.json
+6: Audit Logging, containerd
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+2: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+3: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+4: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+5: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+6: Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Audit Logging, Container Runtime Audit
+2: Container Runtime Audit - Containerd
+3: Container Runtime Audit - Runc
+4: Container Runtime Audit - Runc
+5: Container Runtime Audit - Runc
+6: Container Runtime Audit - Runc
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+2: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+3: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+4: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+5: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+6: Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user, Security
+2: Docker daemon auditing, System Security
+3: Container daemon auditing, System Security
+4: Runc auditing, Container Security
+5: Runc auditing, Container Security
+6: Runc auditing, Container Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+2: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+3: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+4: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+5: Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+6: Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Audit Logging, Docker
+2: Audit Logging, Docker
+3: Audit Logging, Docker
+4: Audit Logging, Docker
+5: Audit Logging, Docker
+6: Audit Logging, Docker
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure the container host has been Hardened
+2: Ensure that the version of Docker is up to date
+3: Run the Docker daemon as a non-root user, if possible
+4: Ensure network traffic is restricted between containers on the default bridge
+5: Ensure the logging level is set to 'info'
+6: Ensure Docker is allowed to make changes to iptables
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security Hardening, Container Security
+2: Docker Version Management, Software Updates
+3: Rootless Docker, Security Best Practices
+4: Network Isolation, Container Networking
+5: Logging Configuration, Auditability
+6: Docker Privilege Management, Security Controls
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure the container host has been Hardened
+2: Ensure that the version of Docker is up to date
+3: Run the Docker daemon as a non-root user, if possible
+4: Ensure network traffic is restricted between containers on the default bridge
+5: Ensure the logging level is set to 'info'
+6: Ensure Docker is allowed to make changes to iptables
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user permissions
+2: Docker daemon security hardening
+3: Docker daemon user management
+4: Network isolation between containers
+5: Logging configuration
+6: Docker iptables access control
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure the container host has been Hardened
+2: Ensure that the version of Docker is up to date
+3: Run the Docker daemon as a non-root user, if possible
+4: Ensure network traffic is restricted between containers on the default bridge
+5: Ensure the logging level is set to 'info'
+6: Ensure Docker is allowed to make changes to iptables
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security Hardening, Container
+2: Docker Version Update
+3: Non-Root Daemon Execution
+4: Network Segmentation
+5: Logging Level Configuration
+6: Dockeriptables Access
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure insecure registries are not used
+2: Ensure aufs storage driver is not used
+3: Ensure TLS authentication for Docker daemon is configured
+4: Ensure the default ulimit is configured appropriately
+5: Enable user namespace support
+6: Ensure the default cgroup usage has been confirmed
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security, Registry Management
+2: Docker Driver Security
+3: Authentication & TLS
+4: System Resource Limits
+5: User Namespace Support
+6: Cgroup Configuration
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure insecure registries are not used
+2: Ensure aufs storage driver is not used
+3: Ensure TLS authentication for Docker daemon is configured
+4: Ensure the default ulimit is configured appropriately
+5: Enable user namespace support
+6: Ensure the default cgroup usage has been confirmed
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Secure registry access
+3: Docker daemon TLS
+4: Ulimit configuration
+5: User namespace support
+6: Cgroup usage confirmation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure insecure registries are not used
+2: Ensure aufs storage driver is not used
+3: Ensure TLS authentication for Docker daemon is configured
+4: Ensure the default ulimit is configured appropriately
+5: Enable user namespace support
+6: Ensure the default cgroup usage has been confirmed
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Registry Management
+2: Docker Driver Security
+3: Authentication & TLS
+4: System Resource Limits
+5: User Namespace Support
+6: Cgroup Configuration
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure base device size is not changed until needed
+2: Ensure that authorization for Docker client commands is enabled
+3: Ensure centralized and remote logging is configured
+4: Ensure containers are restricted from acquiring new privileges
+5: Ensure live restore is enabled
+6: Ensure Userland Proxy is Disabled
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security Baseline, Container Isolation
+2: Docker Authorization Management
+3: Centralized Logging & Monitoring
+4: Container Privilege Management
+5: Live Restore Capability
+6: Userland Proxy Deactivation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure base device size is not changed until needed
+2: Ensure that authorization for Docker client commands is enabled
+3: Ensure centralized and remote logging is configured
+4: Ensure containers are restricted from acquiring new privileges
+5: Ensure live restore is enabled
+6: Ensure Userland Proxy is Disabled
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user permissions
+2: Docker authorization management
+3: Centralized logging
+4: Container privilege restrictions
+5: Live restore enablement
+6: Userland proxy disable
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure base device size is not changed until needed
+2: Ensure that authorization for Docker client commands is enabled
+3: Ensure centralized and remote logging is configured
+4: Ensure containers are restricted from acquiring new privileges
+5: Ensure live restore is enabled
+6: Ensure Userland Proxy is Disabled
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Base Device Integrity
+2: Docker Authorization
+3: Logging & Monitoring
+4: Container Privilege Management
+5: Container Restore Capability
+6: Userland Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2: Ensure that experimental features are not implemented in production
+3: Ensure that the docker.service file ownership is set to root:root
+4: Ensure that docker.service file permissions are appropriately set
+5: Ensure that docker.socket file ownership is set to root:root
+6: Ensure that docker.socket file permissions are set to 644 or more restrictive
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security Profile Management
+2: Production Isolation
+3: Service Ownership
+4: Service Permissions
+5: Socket Permissions
+6: Security Restrictions
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2: Ensure that experimental features are not implemented in production
+3: Ensure that the docker.service file ownership is set to root:root
+4: Ensure that docker.service file permissions are appropriately set
+5: Ensure that docker.socket file ownership is set to root:root
+6: Ensure that docker.socket file permissions are set to 644 or more restrictive
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Network security
+3: Docker service configuration
+4: Docker socket permissions
+5: Docker socket permissions
+6: Docker socket permissions
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2: Ensure that experimental features are not implemented in production
+3: Ensure that the docker.service file ownership is set to root:root
+4: Ensure that docker.service file permissions are appropriately set
+5: Ensure that docker.socket file ownership is set to root:root
+6: Ensure that docker.socket file permissions are set to 644 or more restrictive
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security Profile Management
+2: Production Release
+3: Service Ownership
+4: Service Permissions
+5: Socket Permissions
+6: Security Restrictions
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the /etc/docker directory ownership is set to root:root
+2: Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3: Ensure that registry certificate file ownership is set to root:root
+4: Ensure that registry certificate file permissions are set to 444 or more restrictively
+5: Ensure that TLS CA certificate file ownership is set to root:root
+6: Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Docker Directory Ownership, Restriction
+2: Docker Directory Permissions, Restriction
+3: Docker Registry Certificate Ownership, Restriction
+4: Docker Registry Certificate Permissions, Restriction
+5: Docker TLS CA Certificate Ownership, Restriction
+6: Docker TLS CA Certificate Permissions, Restriction
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the /etc/docker directory ownership is set to root:root
+2: Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3: Ensure that registry certificate file ownership is set to root:root
+4: Ensure that registry certificate file permissions are set to 444 or more restrictively
+5: Ensure that TLS CA certificate file ownership is set to root:root
+6: Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Docker security hardening
+3: Docker registry access control
+4: Docker certificate security
+5: Docker TLS certificate security
+6: Docker TLS certificate security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the /etc/docker directory ownership is set to root:root
+2: Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3: Ensure that registry certificate file ownership is set to root:root
+4: Ensure that registry certificate file permissions are set to 444 or more restrictively
+5: Ensure that TLS CA certificate file ownership is set to root:root
+6: Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Docker Directory Ownership, Restrictive
+2: Docker Directory Permissions, Restrictive
+3: Docker Registry Certificate Ownership, Restrictive
+4: Docker Registry Certificate Permissions, Restrictive
+5: Docker TLS CA Certificate Ownership, Restrictive
+6: Docker TLS CA Certificate Permissions, Restrictive
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that Docker server certificate file ownership is set to root:root
+2: Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+3: Ensure that the Docker server certificate key file ownership is set to root:root
+4: Ensure that the Docker server certificate key file permissions are set to 400
+5: Ensure that the Docker socket file ownership is set to root:docker
+6: Ensure that the Docker socket file permissions are set to 660 or more restrictively
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Docker Server Certificate Ownership, Security
+2: Docker Socket Permissions, Security
+3: Docker Server Certificate Key Ownership, Security
+4: Docker Socket Permissions, Security
+5: Docker Server Socket Ownership, Security
+6: Docker Socket Permissions, Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that Docker server certificate file ownership is set to root:root
+2: Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+3: Ensure that the Docker server certificate key file ownership is set to root:root
+4: Ensure that the Docker server certificate key file permissions are set to 400
+5: Ensure that the Docker socket file ownership is set to root:docker
+6: Ensure that the Docker socket file permissions are set to 660 or more restrictively
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Docker server certificate permissions
+3: Docker server certificate key permissions
+4: Docker socket permissions
+5: Docker socket permissions
+6: Docker socket permissions
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that Docker server certificate file ownership is set to root:root
+2: Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+3: Ensure that the Docker server certificate key file ownership is set to root:root
+4: Ensure that the Docker server certificate key file permissions are set to 400
+5: Ensure that the Docker socket file ownership is set to root:docker
+6: Ensure that the Docker socket file permissions are set to 660 or more restrictively
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Docker Server Certificate Ownership, Root:Root
+2: Docker Server Certificate Permissions, 444+ restrictively
+3: Docker Server Certificate Key Ownership, Root:Root
+4: Docker Server Certificate Key Permissions, 400
+5: Docker Socket Ownership, Root:docker
+6: Docker Socket Permissions, 660+ restrictively
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the daemon.json file ownership is set to root:root
+2: Ensure that daemon.json file permissions are set to 644 or more restrictive
+3: Ensure that the /etc/default/docker file ownership is set to root:root
+4: Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+5: Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+6: Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Docker Daemon Ownership, Subject: Daemon Permissions
+2: Docker File Permissions, Subject: File Access Restrictions
+3: Docker Default File Permissions, Subject: System Configuration
+4: Docker Default File Permissions, Subject: Strict Access Control
+5: Docker Sysconfig File Permissions, Subject: System Configuration
+6: Docker Sysconfig File Ownership, Subject: System Configuration
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the daemon.json file ownership is set to root:root
+2: Ensure that daemon.json file permissions are set to 644 or more restrictive
+3: Ensure that the /etc/default/docker file ownership is set to root:root
+4: Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+5: Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+6: Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Docker daemon.json permissions
+3: Docker file permissions
+4: Docker file permissions
+5: Docker sysconfig file permissions
+6: Docker sysconfig file ownership
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the daemon.json file ownership is set to root:root
+2: Ensure that daemon.json file permissions are set to 644 or more restrictive
+3: Ensure that the /etc/default/docker file ownership is set to root:root
+4: Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+5: Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+6: Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security - Root ownership for daemon.json
+2: Security - File permissions for daemon.json
+3: Security - Root ownership for /etc/default/docker
+4: Security - File permissions for /etc/default/docker
+5: Security - Sysconfig permissions for /etc/sysconfig/docker
+6: Security - Root ownership for /etc/sysconfig/docker
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the Containerd socket file ownership is set to root:root
+2: Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+3: Ensure that a user for the container has been created
+4: Ensure that containers use only trusted base images
+5: Ensure that unnecessary packages are not installed in the container
+6: Ensure images are scanned and rebuilt to include security patches
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security - Container Socket Permissions
+2: Security - Container Socket Ownership
+3: Security - Container User Creation
+4: Security - Trusted Base Image Usage
+5: Security - Package Management
+6: Security - Image Scanning & Rebuild
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the Containerd socket file ownership is set to root:root
+2: Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+3: Ensure that a user for the container has been created
+4: Ensure that containers use only trusted base images
+5: Ensure that unnecessary packages are not installed in the container
+6: Ensure images are scanned and rebuilt to include security patches
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container security hardening
+2: Container image security best practices
+3: Container user management
+4: Container base image security
+5: Container dependency management
+6: Container vulnerability scanning
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the Containerd socket file ownership is set to root:root
+2: Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+3: Ensure that a user for the container has been created
+4: Ensure that containers use only trusted base images
+5: Ensure that unnecessary packages are not installed in the container
+6: Ensure images are scanned and rebuilt to include security patches
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Containerd Socket Ownership
+2: Security, Socket Permissions
+3: Container User Creation
+4: Security, Trusted Base Images
+5: Security, Package Management
+6: Security, Image Scanning & Rebuild
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure Content trust for Docker is Enabled
+2: Ensure that HEALTHCHECK instructions have been added to container images
+3: Ensure update instructions are not used alone in Dockerfiles
+4: Ensure setuid and setgid permissions are removed
+5: Ensure that COPY is used instead of ADD in Dockerfiles
+6: Ensure secrets are not stored in Dockerfiles
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security, Content Trust
+2: Docker Image Configuration
+3: Dockerfile Best Practices
+4: Security Hardening
+5: Dockerfile Best Practices
+6: Secure Secrets Management
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure Content trust for Docker is Enabled
+2: Ensure that HEALTHCHECK instructions have been added to container images
+3: Ensure update instructions are not used alone in Dockerfiles
+4: Ensure setuid and setgid permissions are removed
+5: Ensure that COPY is used instead of ADD in Dockerfiles
+6: Ensure secrets are not stored in Dockerfiles
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Docker image security best practices
+3: Dockerfile security guidelines
+4: Docker security hardening
+5: Dockerfile structure optimization
+6: Secure secrets management
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure Content trust for Docker is Enabled
+2: Ensure that HEALTHCHECK instructions have been added to container images
+3: Ensure update instructions are not used alone in Dockerfiles
+4: Ensure setuid and setgid permissions are removed
+5: Ensure that COPY is used instead of ADD in Dockerfiles
+6: Ensure secrets are not stored in Dockerfiles
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Content Trust
+2: Docker Image Configuration
+3: Dockerfile Best Practices
+4: Security Hardening
+5: Dockerfile Best Practices
+6: Secure Secrets Management
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure only verified packages are installed
+2: Ensure all signed artifacts are validated
+3: Ensure swarm mode is not Enabled, if not needed
+4: Ensure that, if applicable, an AppArmor Profile is enabled
+5: Ensure that, if applicable, SELinux security options are set
+6: Ensure that Linux kernel capabilities are restricted within containers
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Package Integrity Verification
+2: Artifact Validation
+3: Swarm Mode Control
+4: AppArmor/SELinux Configuration
+5: AppArmor/SELinux Security
+6: Container Linux Kernel Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure only verified packages are installed
+2: Ensure all signed artifacts are validated
+3: Ensure swarm mode is not Enabled, if not needed
+4: Ensure that, if applicable, an AppArmor Profile is enabled
+5: Ensure that, if applicable, SELinux security options are set
+6: Ensure that Linux kernel capabilities are restricted within containers
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user permissions
+2: Container security hardening
+3: Container isolation configuration
+4: Container security best practices
+5: Container security profile management
+6: Container security hardening measures
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure only verified packages are installed
+2: Ensure all signed artifacts are validated
+3: Ensure swarm mode is not Enabled, if not needed
+4: Ensure that, if applicable, an AppArmor Profile is enabled
+5: Ensure that, if applicable, SELinux security options are set
+6: Ensure that Linux kernel capabilities are restricted within containers
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Package Integrity, Container Security
+2: Artifact Validation, Security
+3: Swarm Mode Control, Container Security
+4: AppArmor/SELinux Configuration, Container Security
+5: SELinux Configuration, Container Security
+6: Kernel Capability Restriction, Container Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that privileged containers are not used
+2: Ensure sensitive host system directories are not mounted on containers
+3: Ensure sshd is not run within containers
+4: Ensure privileged ports are not mapped within containers
+5: Ensure that only needed ports are open on the container
+6: Ensure that the host's network namespace is not shared
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Container Security Best Practices
+2: Host System Security for Containers
+3: SSH Security in Containers
+4: Port Security for Containers
+5: Container Isolation and Permissions
+6: Network Namespace Isolation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that privileged containers are not used
+2: Ensure sensitive host system directories are not mounted on containers
+3: Ensure sshd is not run within containers
+4: Ensure privileged ports are not mapped within containers
+5: Ensure that only needed ports are open on the container
+6: Ensure that the host's network namespace is not shared
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container security best practices
+2: Host system isolation for containers
+3: Privilege management within containers
+4: Port security for container networking
+5: Container resource limits and restrictions
+6: Network isolation between containers
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that privileged containers are not used
+2: Ensure sensitive host system directories are not mounted on containers
+3: Ensure sshd is not run within containers
+4: Ensure privileged ports are not mapped within containers
+5: Ensure that only needed ports are open on the container
+6: Ensure that the host's network namespace is not shared
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security Best Practices, Container Security
+2: Host System Security, Container Isolation
+3: SSH Security, Container Security
+4: Port Security, Container Security
+5: Container Configuration, Port Management
+6: Network Security, Container Isolation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the memory usage for containers is limited
+2: Ensure that CPU priority is set appropriately on containers
+3: Ensure that the container's root filesystem is mounted as read only
+4: Ensure that incoming container traffic is bound to a specific host interface
+5: Ensure that the 'on-failure' container restart policy is set to '5'
+6: Ensure that the host's process namespace is not shared
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Container Isolation, 2: Resource Management, 3: Security Hardening, 4: Network Control, 5: Restart Policy, 6: Host Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the memory usage for containers is limited
+2: Ensure that CPU priority is set appropriately on containers
+3: Ensure that the container's root filesystem is mounted as read only
+4: Ensure that incoming container traffic is bound to a specific host interface
+5: Ensure that the 'on-failure' container restart policy is set to '5'
+6: Ensure that the host's process namespace is not shared
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container security hardening
+2: Resource management and limits
+3: Root filesystem protection
+4: Network configuration
+5: Restart policy control
+6: Host isolation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the memory usage for containers is limited
+2: Ensure that CPU priority is set appropriately on containers
+3: Ensure that the container's root filesystem is mounted as read only
+4: Ensure that incoming container traffic is bound to a specific host interface
+5: Ensure that the 'on-failure' container restart policy is set to '5'
+6: Ensure that the host's process namespace is not shared
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Memory Limits, Container Resource Management
+2: CPU Prioritization, Container Resource Allocation
+3: Root File System Read-Only, Container Security
+4: Host Interface Binding, Network Configuration
+5: On-Failure Restart Policy, Container Resilience
+6: Host Namespace Isolation, Container Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the host's IPC namespace is not shared
+2: Ensure that host devices are not directly exposed to containers
+3: Ensure that the default ulimit is overwritten at runtime if needed
+4: Ensure mount propagation mode is not set to shared
+5: Ensure that the host's UTS namespace is not shared
+6: Ensure the default seccomp profile is not Disabled
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Host IPC Namespace Isolation
+2: Host Device Exposure Prevention
+3: Runtime Ulimit Overwrite
+4: Mount Propagation Mode Control
+5: Host UTS Namespace Isolation
+6: Default Seccomp Profile Management
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the host's IPC namespace is not shared
+2: Ensure that host devices are not directly exposed to containers
+3: Ensure that the default ulimit is overwritten at runtime if needed
+4: Ensure mount propagation mode is not set to shared
+5: Ensure that the host's UTS namespace is not shared
+6: Ensure the default seccomp profile is not Disabled
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container security, host isolation
+2: Host-level security, network restrictions
+3: Runtime security, ulimit management
+4: Mount permissions, container isolation
+5: UTS namespace security, host environment
+6: Security profile configuration, default settings
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the host's IPC namespace is not shared
+2: Ensure that host devices are not directly exposed to containers
+3: Ensure that the default ulimit is overwritten at runtime if needed
+4: Ensure mount propagation mode is not set to shared
+5: Ensure that the host's UTS namespace is not shared
+6: Ensure the default seccomp profile is not Disabled
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, IPC Namespace Isolation
+2: Host Isolation, Network Exposure
+3: Runtime Limit Overwrite
+4: Mount Propagation, Shared Mounts
+5: UTS Namespace Protection
+6: Security Profile, Seccomp Disabled
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that docker exec commands are not used with the privileged option
+2: Ensure that docker exec commands are not used with the user=root option
+3: Ensure that cgroup usage is confirmed
+4: Ensure that the container is restricted from acquiring additional privileges
+5: Ensure that container health is checked at runtime
+6: Ensure that Docker commands always make use of the latest version of their image
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Privilege Management, Docker
+2: Root User Restrictions, Docker
+3: Cgroup Control, Docker
+4: Privilege Isolation, Docker
+5: Runtime Health Monitoring, Docker
+6: Image Versioning, Docker
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that docker exec commands are not used with the privileged option
+2: Ensure that docker exec commands are not used with the user=root option
+3: Ensure that cgroup usage is confirmed
+4: Ensure that the container is restricted from acquiring additional privileges
+5: Ensure that container health is checked at runtime
+6: Ensure that Docker commands always make use of the latest version of their image
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Docker security best practices
+2: Docker container isolation
+3: Docker image security
+4: Docker privilege management
+5: Docker runtime monitoring
+6: Docker image updates
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that docker exec commands are not used with the privileged option
+2: Ensure that docker exec commands are not used with the user=root option
+3: Ensure that cgroup usage is confirmed
+4: Ensure that the container is restricted from acquiring additional privileges
+5: Ensure that container health is checked at runtime
+6: Ensure that Docker commands always make use of the latest version of their image
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Privilege Management
+2: Root Access Restriction
+3: Cgroup Control
+4: Container Isolation
+5: Runtime Health Monitoring
+6: Image Versioning
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the PIDs cgroup limit is used
+2: Ensure that Docker's default bridge "docker0" is not used
+3: Ensure that the host's user namespaces are not shared
+4: Ensure that the Docker socket is not mounted inside any containers
+5: Ensure that image sprawl is avoided
+6: Ensure that container sprawl is avoided
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security - PID limit management
+2: Security - Bridge configuration
+3: Security - Host namespace isolation
+4: Security - Docker socket security
+5: Security - Image sprawl prevention
+6: Security - Container sprawl prevention
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the PIDs cgroup limit is used
+2: Ensure that Docker's default bridge "docker0" is not used
+3: Ensure that the host's user namespaces are not shared
+4: Ensure that the Docker socket is not mounted inside any containers
+5: Ensure that image sprawl is avoided
+6: Ensure that container sprawl is avoided
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user, Security
+2: Docker bridge configuration, Network Security
+3: Host user namespaces, System Security
+4: Docker socket access, Security
+5: Image sprawl prevention, Infrastructure Security
+6: Container sprawl prevention, Infrastructure Security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the PIDs cgroup limit is used
+2: Ensure that Docker's default bridge "docker0" is not used
+3: Ensure that the host's user namespaces are not shared
+4: Ensure that the Docker socket is not mounted inside any containers
+5: Ensure that image sprawl is avoided
+6: Ensure that container sprawl is avoided
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Container Isolation
+2: Docker Bridge Management
+3: Host User Namespace Protection
+4: Docker Socket Security
+5: Image Management Best Practices
+6: Container Management Strategies
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that the minimum number of manager nodes have been created in a swarm
+2: Ensure that swarm services are bound to a specific host interface
+3: Ensure that all Docker swarm overlay networks are encrypted
+4: Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+5: Ensure that swarm manager is run in auto-lock mode
+6: Ensure that the swarm manager auto-lock key is rotated periodically
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security, Manager Node Count
+2: Network Configuration, Interface Binding
+3: Encryption, Network Security
+4: Secret Management, Secrets Handling
+5: Security, Manager Lifecycle
+6: Security, Key Rotation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that the minimum number of manager nodes have been created in a swarm
+2: Ensure that swarm services are bound to a specific host interface
+3: Ensure that all Docker swarm overlay networks are encrypted
+4: Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+5: Ensure that swarm manager is run in auto-lock mode
+6: Ensure that the swarm manager auto-lock key is rotated periodically
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container security, Docker swarm
+2: Network security, Docker swarm overlay networks
+3: Secret management, Docker swarm secrets
+4: Management security, Docker swarm manager
+5: Auto-lock management, Docker swarm manager
+6: Key rotation, Docker swarm secret management
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that the minimum number of manager nodes have been created in a swarm
+2: Ensure that swarm services are bound to a specific host interface
+3: Ensure that all Docker swarm overlay networks are encrypted
+4: Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+5: Ensure that swarm manager is run in auto-lock mode
+6: Ensure that the swarm manager auto-lock key is rotated periodically
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Manager Node Count
+2: Network Configuration, Interface Binding
+3: Encryption, Network Security
+4: Secret Management, Secrets Handling
+5: Security, Manager Lifecycle
+6: Security, Key Rotation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+1: Ensure that node certificates are rotated as appropriate
+2: Ensure that CA certificates are rotated as appropriate
+3: Ensure that management plane traffic is separated from data plane traffic
+
+*Prompt Type*
+zero-shot
+
+*LLM Output*
+1: Security Best Practices
+2: Certificate Management
+3: Network Segmentation
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Example: 1: container user
+1: Ensure that node certificates are rotated as appropriate
+2: Ensure that CA certificates are rotated as appropriate
+3: Ensure that management plane traffic is separated from data plane traffic
+
+*Prompt Type*
+few-shot
+
+*LLM Output*
+1: Container user
+2: Container security
+3: Network security
+
+*LLM Name*
+google/gemma-3-1b-it
+
+*Prompt Used*
+Classify the Docker security titles below. Return one line per title in the format NUMBER: subject, using a short subject label. Do not repeat titles or use JSON.
+Identify the subject of each title and check that every number has a label.
+1: Ensure that node certificates are rotated as appropriate
+2: Ensure that CA certificates are rotated as appropriate
+3: Ensure that management plane traffic is separated from data plane traffic
+
+*Prompt Type*
+chain-of-thought
+
+*LLM Output*
+1: Security, Certificate Management
+2: Security, CA Management
+3: Network Security
+

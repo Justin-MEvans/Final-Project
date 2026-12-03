@@ -1,0 +1,6 @@
+audit logging - docker,Ensure auditing is configured for Docker files and directories - /etc/default/docker
+audit logging - docker,Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+audit logging - docker,Ensure auditing is configured for Docker files and directories - docker.sock
+audit logging - docker configuration,Ensure auditing is configured for Docker files and directories - /etc/default/docker
+audit logging - docker daemon,Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+audit logging - docker socket,Ensure auditing is configured for Docker files and directories - docker.socket
